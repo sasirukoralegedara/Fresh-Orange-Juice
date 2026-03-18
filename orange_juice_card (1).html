@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Orange Juice Card</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #f0f0f0;
+      margin: 0;
+    }
+
+    .page-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: #5C2E00;
+      margin-bottom: 24px;
+      letter-spacing: 0.02em;
+      text-align: center;
+    }
+
+    .page-title span {
+      color: #E05C00;
+    }
+
+    .card {
+      width: 220px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #FFF8F0;
+      border: 1px solid #F4C97A;
+      font-family: 'DM Sans', sans-serif;
+      position: relative;
+    }
+
+    .img-wrap {
+      background: linear-gradient(170deg, #FFE29A 0%, #FFB347 100%);
+      padding: 18px 18px 0;
+      text-align: center;
+      position: relative;
+    }
+
+    .img-wrap img {
+      width: 130px;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .promo-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: #E05C00;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 3px 9px;
+      border-radius: 20px;
+      letter-spacing: 0.03em;
+    }
+
+    .info {
+      padding: 14px 16px 16px;
+    }
+
+    .delivery {
+      font-size: 10px;
+      color: #B86A00;
+      background: #FFE8B2;
+      border-radius: 20px;
+      padding: 2px 8px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .title-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .name {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px;
+      color: #5C2E00;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: 700;
+      color: #E05C00;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .tags {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      font-size: 10px;
+      background: #FFE3B0;
+      color: #A85200;
+      border-radius: 20px;
+      padding: 2px 8px;
+    }
+
+    .order-btn {
+      width: 100%;
+      background: #E05C00;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 0;
+      font-size: 13px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s;
+    }
+
+    .order-btn:hover {
+      background: #C24D00;
+    }
+
+    .arrow {
+      display: inline-block;
+      transform: rotate(-45deg);
+      font-size: 13px;
+    }
+
+    .description {
+      font-size: 11px;
+      color: #A85200;
+      line-height: 1.6;
+      margin-bottom: 12px;
+      font-family: 'DM Sans', sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="page-title">Fresh <span>Orange Juice</span></h1>
+
+  <div class="card">
+    <div class="img-wrap">
+      <span class="promo-badge">5$</span>
+      <!-- Replace src with your image path -->
+      <img src="orange_juice.jpg" alt="Orange Juice" />
+    </div>
+    <div class="info">
+      <div class="delivery">Free Delivery until 16/06/2026</div>
+      <div class="title-row">
+        <span class="name">Orange Juice</span>
+        <span class="price">5$</span>
+      </div>
+      <div class="tags">
+        <span class="tag">Orange</span>
+        <span class="tag">Ice</span>
+        <span class="tag">Fresh</span>
+      </div>
+      <p class="description">100% fresh-squeezed oranges blended with ice. A cool, refreshing burst of natural citrus flavor in every sip.</p>
+      <button class="order-btn">
+        Order Now <span class="arrow">&#8599;</span>
+      </button>
+    </div>
+  </div>
+
+</body>
+</html>
